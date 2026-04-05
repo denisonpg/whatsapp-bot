@@ -105,7 +105,7 @@ async def log_requests(request: Request, call_next):
     response = await call_next(request)
     duracion = time.time() - inicio
     logger.info(
-        f"{request.method} {request.url.path} → {response.status_code} ({duracion:.3f}s)"
+        f"{request.method} {request.url.path} [{response.status_code}] ({duracion:.3f}s)"
     )
     return response
 

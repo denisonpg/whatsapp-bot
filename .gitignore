@@ -1,0 +1,56 @@
+# Variables de entorno - NUNCA subir al repositorio
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Archivos generados en tiempo de ejecución
+static/facturas/
+static/reportes/
+*.pdf
+
+# Credenciales de Google
+credentials.json
+token.json
+google_credentials.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Base de datos local (si usas SQLite para desarrollo)
+*.db
+*.sqlite3
+
+# Alembic
+alembic/versions/*.py
+!alembic/versions/.gitkeep
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mypy
+.mypy_cache/

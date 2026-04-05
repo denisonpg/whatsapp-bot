@@ -1,0 +1,30 @@
+{
+  "bienvenida": "Hello! I'm Nova, your virtual assistant. How can I help you today?",
+  "error_general": "Sorry, I had a small issue. Could you please repeat your message?",
+  "cita_creada": "✅ Appointment confirmed! We'll see you on {fecha} at {hora}.",
+  "cita_cancelada": "Your appointment has been cancelled. Write us whenever you want to reschedule.",
+  "cita_sin_disponibilidad": "Sorry, that time slot is not available. Would you like to see alternatives?",
+  "lista_espera": "I've added you to our waiting list. We'll notify you when there's availability.",
+  "link_pago": "💳 Here's your payment link: {url}",
+  "pago_confirmado": "✅ Payment received! Your invoice is on its way.",
+  "recordatorio": "⏰ Reminder: you have an appointment tomorrow {fecha} at {hora}.",
+  "encuesta": "How would you rate your experience? Reply with a number from 1 to 5.",
+  "gracias_calificacion_alta": "Thank you for your {calificacion}⭐! We're glad you had a great experience.",
+  "gracias_calificacion_baja": "Thank you for your feedback. We'll work on improving.",
+  "cumpleanos": "🎂 Happy Birthday, {nombre}! You have a special {descuento}% discount today.",
+  "inactivo": "Hi {nombre}! We miss you. Shall we schedule your next appointment? We have a special offer.",
+  "referido": "🎁 Your referral code is: {codigo}. Share it and both of you get {descuento}% off.",
+  "sin_horarios": "No time slots available for that date. Would you like another date?",
+  "empleados_disponibles": "The following specialists are available: {empleados}",
+  "servicios_disponibles": "These are our services: {servicios}",
+  "stock_agotado": "Sorry, that product/service is not available at the moment.",
+  "dias_semana": {
+    "lunes": "Monday",
+    "martes": "Tuesday",
+    "miercoles": "Wednesday",
+    "jueves": "Thursday",
+    "viernes": "Friday",
+    "sabado": "Saturday",
+    "domingo": "Sunday"
+  }
+}

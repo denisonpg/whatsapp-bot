@@ -1,0 +1,30 @@
+{
+  "bienvenida": "¡Hola! Soy Nova, tu asistente virtual. ¿En qué puedo ayudarte hoy?",
+  "error_general": "Disculpa, tuve un pequeño problema. ¿Podrías repetir tu mensaje, por favor?",
+  "cita_creada": "✅ ¡Cita confirmada! Te esperamos el {fecha} a las {hora}.",
+  "cita_cancelada": "Tu cita ha sido cancelada. Escríbenos cuando quieras reagendar.",
+  "cita_sin_disponibilidad": "Lo siento, ese horario no está disponible. ¿Te gustaría ver horarios alternativos?",
+  "lista_espera": "Te he puesto en lista de espera. Te avisaremos cuando haya disponibilidad.",
+  "link_pago": "💳 Aquí está tu link de pago: {url}",
+  "pago_confirmado": "✅ ¡Pago recibido! Tu factura está en camino.",
+  "recordatorio": "⏰ Recordatorio: tienes una cita mañana {fecha} a las {hora}.",
+  "encuesta": "¿Cómo calificarías tu experiencia? Responde con un número del 1 al 5.",
+  "gracias_calificacion_alta": "¡Gracias por tu {calificacion}⭐! Nos alegra que hayas tenido una excelente experiencia.",
+  "gracias_calificacion_baja": "Gracias por tu retroalimentación. Trabajaremos para mejorar.",
+  "cumpleanos": "🎂 ¡Feliz cumpleaños, {nombre}! Tienes un {descuento}% de descuento especial hoy.",
+  "inactivo": "¡Hola {nombre}! Te extrañamos. ¿Agendamos tu próxima cita? Tenemos un descuento especial para ti.",
+  "referido": "🎁 Tu código de referido es: {codigo}. Compártelo y ambos recibirán {descuento}% de descuento.",
+  "sin_horarios": "No hay horarios disponibles para esa fecha. ¿Te gustaría otra fecha?",
+  "empleados_disponibles": "Los siguientes especialistas están disponibles: {empleados}",
+  "servicios_disponibles": "Estos son nuestros servicios: {servicios}",
+  "stock_agotado": "Lo sentimos, ese producto/servicio no está disponible en este momento.",
+  "dias_semana": {
+    "lunes": "Lunes",
+    "martes": "Martes",
+    "miercoles": "Miércoles",
+    "jueves": "Jueves",
+    "viernes": "Viernes",
+    "sabado": "Sábado",
+    "domingo": "Domingo"
+  }
+}
